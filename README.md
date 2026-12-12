@@ -1,6 +1,6 @@
 # Hi, I'm Nadeem Akram
 
-Full-stack engineer in Lahore, Pakistan. I build SaaS products, business systems and mobile apps.
+Full-stack engineer. I build SaaS products, business systems and mobile apps.
 
 **Projects**
 - [SEOpeck](https://seopeck.com): free SEO, webmaster, PDF and image tools
